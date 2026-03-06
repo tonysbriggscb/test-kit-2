@@ -1,0 +1,85 @@
+/* Coinbase Sans */
+@font-face {
+  font-family: 'Coinbase Sans';
+  src: url('./CoinbaseSans-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Coinbase Sans';
+  src: url('./CoinbaseSans-Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Coinbase Display */
+@font-face {
+  font-family: 'Coinbase Display';
+  src: url('./CoinbaseDisplay-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Coinbase Display';
+  src: url('./CoinbaseDisplay-Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Coinbase Text */
+@font-face {
+  font-family: 'Coinbase Text';
+  src: url('./CoinbaseText-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Coinbase Text';
+  src: url('./CoinbaseText-Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Coinbase Mono */
+@font-face {
+  font-family: 'Coinbase Mono';
+  src: url('./CoinbaseMono-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Coinbase Mono';
+  src: url('./CoinbaseMono-Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/*
+ * Set font variables outside any @layer so they have maximum specificity
+ * and override CDS defaults (which are inside @layer cds).
+ */
+:root {
+  --defaultFont-sans: 'Coinbase Sans', 'Coinbase Text', -apple-system, BlinkMacSystemFont, sans-serif;
+  --defaultFont-mono: 'Coinbase Mono', Menlo, Consolas, monospace;
+  --cds-font-sans: 'Coinbase Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --cds-font-display: 'Coinbase Display', 'Coinbase Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --cds-font-text: 'Coinbase Text', 'Coinbase Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --cds-font-mono: 'Coinbase Mono', Menlo, Consolas, monospace;
+}
+
+html,
+body {
+  font-family: 'Coinbase Sans', 'Coinbase Text', -apple-system, BlinkMacSystemFont, sans-serif;
+}

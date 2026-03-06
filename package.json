@@ -3,9 +3,12 @@
   "private": true,
   "workspaces": [
     "web",
-    "mobile"
+    "mobile",
+    "sketch-tool"
   ],
   "scripts": {
+    "sketch:dev": "yarn workspace sketch-tool dev",
+    "sketch:build": "yarn workspace sketch-tool build",
     "web:dev": "yarn workspace cds-playground-web dev",
     "web:build": "yarn workspace cds-playground-web build",
     "web:start": "yarn workspace cds-playground-web start",
